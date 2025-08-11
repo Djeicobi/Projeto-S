@@ -1,24 +1,42 @@
-/.phpunit.cache
+# Arquivos gerados pelo Laravel e dependências
+/vendor/
+/node_modules/
 /bootstrap/ssr
-/node_modules
 /public/build
 /public/hot
 /public/storage
 /storage/*.key
 /storage/pail
-/vendor
+
+# Arquivos de ambiente
 .env
 .env.backup
 .env.production
-.phpactor.json
-.phpunit.result.cache
-Homestead.json
-Homestead.yaml
+
+# Logs e arquivos temporários
 npm-debug.log
 yarn-error.log
-/auth.json
+
+# Cache e resultados de testes
+.phpunit.cache
+.phpunit.result.cache
+
+# Configurações de ambiente local
+Homestead.json
+Homestead.yaml
+auth.json
+
+# Configurações de IDEs e editores
 /.fleet
 /.idea
 /.nova
 /.vscode
 /.zed
+/.phpactor.json
+
+# Arquivos específicos do Laravel (versões anteriores)
+bootstrap/compiled.php
+app/storage/
+public_html/storage
+public_html/hot
+/.vagrant
